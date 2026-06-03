@@ -18406,6 +18406,7 @@ mjdejav2
 mjdejavu
 mjderngr
 mjdiplob
+mjdiploba
 mjifb
 mjifb2
 mjifb3
@@ -20092,7 +20093,6 @@ pokemech
 pokgoget
 punifrnd
 punij1m
-punij1pk
 punij1pu
 punij2pk
 punirune
@@ -20614,6 +20614,10 @@ lk3000
 @source:handheld/monty.cpp
 mmonty
 monty
+
+@source:handheld/mylife.cpp
+mylife
+mylifei
 
 @source:handheld/pensebem.cpp
 pbem2017
@@ -21828,7 +21832,9 @@ iqblock
 
 @source:igs/jackie.cpp
 jackie
+jackiea
 kungfu
+spec8way
 
 @source:igs/lordgun.cpp
 aliencha
@@ -36268,8 +36274,8 @@ sforteb
 sfortec
 sfortec1
 
-@source:novag/ssaphire.cpp
-ssaphire
+@source:novag/ssapphire.cpp
+ssapphire
 
 @source:novag/vip.cpp
 nsvip
@@ -40285,6 +40291,7 @@ mrjong
 
 @source:sanritsu/ron.cpp
 ron2
+ron2a
 
 @source:sanritsu/sprcros2.cpp
 sprcros2
@@ -42828,10 +42835,11 @@ renju
 
 @source:seta/speedatk.cpp
 daifugo
+hana6
+hana6bl
 hanaren2
 harashi
 speedatk
-unkalba
 
 @source:seta/speglsht.cpp
 speglsht
@@ -46036,6 +46044,7 @@ palamed
 palamedj
 plgirls
 plgirls2
+plgirls2j
 plgirls2b
 plotting
 plottinga
